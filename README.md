@@ -30,6 +30,9 @@ Git Bash, Linux or macOS:
  
 Open http://localhost:8080/swagger-ui/index.html, click **Authorize** and log in as `admin` with your admin password.
  
+
+ **Live demo:** https://booking-api-production-cb58ca45.up.railway.app/swagger-ui/index.html
+(Login available on request)
 ## Endpoints
 | Method | Path | Purpose |
 |---|---|---|
