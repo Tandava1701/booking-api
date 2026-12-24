@@ -21,13 +21,13 @@ public class AppointmentService {
 
     public Appointment create(AppointmentRequest request) {
         checkSlot(request.startTime());
-        return save(new Appointment(request.customerName(), request.startTime()));
+        return save(new Appointment(request.customerName(), request.phoneNumber(), request.startTime()));
     }
 
     public Appointment update(Long id, AppointmentRequest request) {
         checkSlot(request.startTime());
         Appointment appointment = find(id);
-        appointment.update(request.customerName(), request.startTime());
+        appointment.update(request.customerName(), request.phoneNumber(), request.startTime());
         return save(appointment);
     }
 
