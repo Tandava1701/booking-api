@@ -11,7 +11,9 @@ import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.web.SecurityFilterChain;
 
 @Configuration
-@OpenAPIDefinition(security = @SecurityRequirement(name = "basic"))
+@OpenAPIDefinition(
+    info = @io.swagger.v3.oas.annotations.info.Info(title = "Appointment Booking API", version = "1.0"),
+    security = @SecurityRequirement(name = "basic"))
 @SecurityScheme(name = "basic", type = SecuritySchemeType.HTTP, scheme = "basic")
 public class SecurityConfig {
 
